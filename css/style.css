@@ -275,6 +275,7 @@ h3{font-size:17px;font-weight:600}
 .contact-form .full .btn{align-self:flex-start}
 .form-success{min-height:360px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px}
 .form-success[hidden]{display:none}
+.contact-form[hidden]{display:none}
 .hp-field{position:absolute!important;left:-9999px!important;top:auto;width:1px;height:1px;overflow:hidden}
 .form-error{color:#b3261e;font-size:14px;font-weight:600}
 .form-error[hidden]{display:none}
